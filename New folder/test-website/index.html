@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Urban Barber | Haircuts · Bites · Drinks</title>
+    <meta name="description" content="The Urban Barber aan de Laan van Mensenrechten 500. Knippen, scheren en baardverzorging. Maak online een afspraak.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Header / navigatie ===== -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a href="#top" class="header__logo" aria-label="The Urban Barber, naar boven">
+                <img src="img/logo.jpg" alt="Logo The Urban Barber">
+            </a>
+            <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="#diensten">Diensten &amp; prijzen</a>
+                <a href="#kapsels">Kapsels</a>
+                <a href="#sfeer">De zaak</a>
+                <a href="#contact">Contact</a>
+                <a href="#afspraak" class="btn btn--small">Afspraak maken</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== Hero met call-to-action ===== -->
+        <section class="hero">
+            <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <p class="hero__script">The</p>
+                <h1>Urban Barber</h1>
+                <p class="hero__tag">Haircuts · Bites · Drinks</p>
+                <p class="hero__text">Een strakke coupe, een goed gesprek en iets lekkers aan de bar. Welkom in onze barbershop aan de Laan van Mensenrechten.</p>
+                <div class="hero__buttons">
+                    <a href="#afspraak" class="btn">Maak een afspraak</a>
+                    <a href="#diensten" class="btn btn--ghost">Bekijk prijzen</a>
+                </div>
+                <ul class="hero__facts">
+                    <li><strong>Ma t/m za</strong> 10:00 – 20:00</li>
+                    <li><strong>Laan van Mensenrechten 500</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Diensten & prijzen ===== -->
+        <section class="section" id="diensten">
+            <div class="container">
+                <header class="section__head">
+                    <p class="eyebrow">Wat we doen</p>
+                    <h2>Diensten &amp; prijzen</h2>
+                    <p>Bij elke behandeling krijg je een drankje van de bar. Prijzen zijn inclusief btw.</p>
+                </header>
+
+                <div class="services">
+                    <article class="service">
+                        <div class="service__top"><h3>Knippen</h3><span class="price">€ 30</span></div>
+                        <p>Klassieke herensnit met schaar en tondeuse, afgemaakt met styling naar keuze.</p>
+                        <span class="duration">ca. 30 min</span>
+                    </article>
+                    <article class="service">
+                        <div class="service__top"><h3>Fade</h3><span class="price">€ 35</span></div>
+                        <p>Skin-, low-, mid- of high fade. Strak in elkaar overlopend, tot op de millimeter.</p>
+                        <span class="duration">ca. 40 min</span>
+                    </article>
+                    <article class="service">
+                        <div class="service__top"><h3>Wassen, knippen &amp; stylen</h3><span class="price">€ 38</span></div>
+                        <p>Haarwassing met hoofdhuidmassage, knipbeurt en styling met onze eigen producten.</p>
+                        <span class="duration">ca. 45 min</span>
+                    </article>
+                    <article class="service">
+                        <div class="service__top"><h3>Baard trimmen</h3><span class="price">€ 20</span></div>
+                        <p>Baard in model brengen, contouren strak zetten en verzorgen met baardolie.</p>
+                        <span class="duration">ca. 20 min</span>
+                    </article>
+                    <article class="service">
+                        <div class="service__top"><h3>Hot towel scheren</h3><span class="price">€ 28</span></div>
+                        <p>Traditionele scheerbeurt met mes, warme handdoeken en verzorgende aftershave.</p>
+                        <span class="duration">ca. 30 min</span>
+                    </article>
+                    <article class="service service--highlight">
+                        <div class="service__top"><h3>The Urban Deal</h3><span class="price">€ 50</span></div>
+                        <p>Knippen + baard trimmen + hot towel. Het complete pakket, met een drankje naar keuze.</p>
+                        <span class="duration">ca. 60 min</span>
+                    </article>
+                    <article class="service">
+                        <div class="service__top"><h3>Kinderen (t/m 12 jaar)</h3><span class="price">€ 22</span></div>
+                        <p>Een frisse coupe voor de kleinste klanten, rustig en met aandacht.</p>
+                        <span class="duration">ca. 25 min</span>
+                    </article>
+                </div>
+                <p class="note">* Testwebsite: prijzen en tijden zijn voorbeeldwaarden en moeten nog door de opdrachtgever bevestigd worden.</p>
+            </div>
+        </section>
+
+        <!-- ===== Kapsels ===== -->
+        <section class="section section--wood" id="kapsels">
+            <div class="container">
+                <header class="section__head">
+                    <p class="eyebrow">Ons werk</p>
+                    <h2>Kapsels</h2>
+                    <p>Een greep uit de kapsels die wij dagelijks knippen.</p>
+                </header>
+                <div class="cuts">
+                    <figure class="cut"><img src="img/01_pompadour_fade.jpg" alt="Pompadour fade" loading="lazy"><figcaption>Pompadour fade</figcaption></figure>
+                    <figure class="cut"><img src="img/02_natuurlijke_golf.jpg" alt="Natuurlijke golf" loading="lazy"><figcaption>Natuurlijke golf</figcaption></figure>
+                    <figure class="cut"><img src="img/03_strakke_fade.jpg" alt="Strakke fade" loading="lazy"><figcaption>Strakke fade</figcaption></figure>
+                    <figure class="cut"><img src="img/04_krullentaper.jpg" alt="Krullen taper" loading="lazy"><figcaption>Krullen taper</figcaption></figure>
+                    <figure class="cut"><img src="img/05_slick_back.jpg" alt="Slick back" loading="lazy"><figcaption>Slick back</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Sfeer / fotogalerij ===== -->
+        <section class="section" id="sfeer">
+            <div class="container">
+                <header class="section__head">
+                    <p class="eyebrow">Hout, steen &amp; leer</p>
+                    <h2>De zaak</h2>
+                    <p>Bakstenen muren, warm hout, leren stoelen en een volle bar. Kom binnen en voel je thuis.</p>
+                </header>
+                <div class="gallery">
+                    <button class="gallery__item gallery__item--wide"><img src="img/01_overzicht_urban_barber.jpg" alt="Overzicht van de barbershop" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/03_barberwerkplek.jpg" alt="Barberwerkplek" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/02_ontvangstbalie.jpg" alt="Ontvangstbalie" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/06_lederen_lounge.jpg" alt="Lederen lounge" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/07_bar_en_wachtruimte.jpg" alt="Bar en wachtruimte" loading="lazy"></button>
+                    <button class="gallery__item gallery__item--wide"><img src="img/09_kappersstoelen_met_bakstenen_wand.jpg" alt="Kappersstoelen met bakstenen wand" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/04_urban_art_interieur.jpg" alt="Urban art interieur" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/05_luxe_gouden_inrichting.jpg" alt="Luxe gouden inrichting" loading="lazy"></button>
+                    <button class="gallery__item"><img src="img/08_barberstations_en_bar.jpg" alt="Barberstations en bar" loading="lazy"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Afspraak maken ===== -->
+        <section class="section section--booking" id="afspraak">
+            <div class="container booking">
+                <div class="booking__info">
+                    <p class="eyebrow">Online boeken</p>
+                    <h2>Maak een afspraak</h2>
+                    <p>Kies je behandeling, datum en tijd. Je ontvangt direct een bevestiging. Liever bellen? Dat kan ook.</p>
+                    <ul class="checklist">
+                        <li>Geen account nodig</li>
+                        <li>Betalen doe je in de zaak</li>
+                        <li>Open maandag t/m zaterdag, 10:00 – 20:00</li>
+                    </ul>
+                </div>
+
+                <form class="form card" id="booking-form" novalidate>
+                    <div class="field">
+                        <label for="b-service">Behandeling</label>
+                        <select id="b-service" name="service" required>
+                            <option value="">Kies een behandeling</option>
+                            <option>Knippen (€ 30)</option>
+                            <option>Fade (€ 35)</option>
+                            <option>Wassen, knippen &amp; stylen (€ 38)</option>
+                            <option>Baard trimmen (€ 20)</option>
+                            <option>Hot towel scheren (€ 28)</option>
+                            <option>The Urban Deal (€ 50)</option>
+                            <option>Kinderen t/m 12 jaar (€ 22)</option>
+                        </select>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="b-date">Datum</label>
+                            <input type="date" id="b-date" name="date" required>
+                        </div>
+                        <div class="field">
+                            <label for="b-time">Tijd</label>
+                            <select id="b-time" name="time" required>
+                                <option value="">Kies eerst een datum</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="b-name">Naam</label>
+                        <input type="text" id="b-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="b-email">E-mail</label>
+                            <input type="email" id="b-email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="b-phone">Telefoon <span class="optional">(optioneel)</span></label>
+                            <input type="tel" id="b-phone" name="phone" autocomplete="tel">
+                        </div>
+                    </div>
+                    <p class="form__error" id="booking-error" role="alert"></p>
+                    <button type="submit" class="btn btn--full">Afspraak bevestigen</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section class="section" id="contact">
+            <div class="container contact">
+                <div class="contact__info">
+                    <p class="eyebrow">Langskomen of vragen?</p>
+                    <h2>Contact</h2>
+
+                    <div class="info-block">
+                        <h3>Adres</h3>
+                        <p>Laan van Mensenrechten 500</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Laan+van+Mensenrechten+500" target="_blank" rel="noopener">Route plannen &rarr;</a>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Openingstijden</h3>
+                        <table class="hours">
+                            <tbody>
+                                <tr data-day="1"><td>Maandag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="2"><td>Dinsdag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="3"><td>Woensdag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="4"><td>Donderdag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="5"><td>Vrijdag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="6"><td>Zaterdag</td><td>10:00 – 20:00</td></tr>
+                                <tr data-day="0"><td>Zondag</td><td>Gesloten</td></tr>
+                            </tbody>
+                        </table>
+                        <p class="open-status" id="open-status"></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Bellen of mailen</h3>
+                        <p><a href="tel:+31000000000">+31 (0)00 000 0000</a><br>
+                        <a href="mailto:info@theurbanbarber.nl">info@theurbanbarber.nl</a></p>
+                        <p class="note">* Telefoonnummer en e-mail zijn voorbeeldwaarden.</p>
+                    </div>
+                </div>
+
+                <form class="form card" id="contact-form" novalidate>
+                    <h3>Stel je vraag</h3>
+                    <div class="field">
+                        <label for="c-name">Naam</label>
+                        <input type="text" id="c-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="c-email">E-mail</label>
+                        <input type="email" id="c-email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="c-message">Bericht</label>
+                        <textarea id="c-message" name="message" rows="5" required></textarea>
+                    </div>
+                    <p class="form__error" id="contact-error" role="alert"></p>
+                    <button type="submit" class="btn btn--full">Versturen</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <img src="img/logo.jpg" alt="The Urban Barber" class="footer__logo">
+            <p>Laan van Mensenrechten 500 · Ma t/m za 10:00 – 20:00</p>
+            <p class="footer__small">&copy; <span id="year"></span> The Urban Barber · Testwebsite ADHW</p>
+        </div>
+    </footer>
+
+    <!-- Bevestiging / melding -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal__box card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+            <button class="btn" id="modal-close">Sluiten</button>
+        </div>
+    </div>
+
+    <!-- Lightbox galerij -->
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox__close" aria-label="Sluiten">&times;</button>
+        <img src="" alt="">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
