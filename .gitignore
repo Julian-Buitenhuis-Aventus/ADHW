@@ -1,0 +1,10 @@
+# Tijdelijke Office-bestanden (Word maakt deze aan als een document open staat)
+~$*
+
+# Systeembestanden
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
