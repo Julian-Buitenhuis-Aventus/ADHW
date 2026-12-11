@@ -3,6 +3,8 @@
 Website-template voor **The Urban Barber** (Haircuts · Bites · Drinks), Laan van de Mensenrechten 500.
 Gemaakt voor *Project 2 – Urban Barber, opdracht 3: GitHub & website-template* (Project fase 1, Software development).
 
+**Live bekijken:** <https://julian-buitenhuis-aventus.github.io/ADHW/> (GitHub Pages, wordt automatisch bijgewerkt vanaf `main`)
+
 De template is gebouwd met alleen **HTML, CSS en een klein beetje JavaScript**, op basis van de wireframe in [`Files/Wireframe Urban Barber.png`](Files/Wireframe%20Urban%20Barber.png).
 
 ## Pagina's
