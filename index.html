@@ -3,27 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Urban Barber | Haircuts · Bites · Drinks</title>
-    <meta name="description" content="The Urban Barber aan de Laan van de Mensenrechten 500. Knippen, scheren en baardverzorging met een hapje en drankje.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <title>The Urban Barber</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <a href="#main" class="skip-link">Naar inhoud</a>
 
-    <!-- ===== Header (zelfde op elke pagina) ===== -->
-    <header class="header">
-        <div class="container header__inner">
-            <a href="index.html" class="header__logo" aria-label="The Urban Barber, naar home">
-                <img src="img/logo.jpg" alt="Logo The Urban Barber">
-            </a>
-            <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav">
-                <span></span><span></span><span></span>
-            </button>
-            <nav class="nav" id="nav" aria-label="Hoofdmenu">
-                <a href="index.html" aria-current="page">Home</a>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo"><img src="img/logo.jpg" alt="The Urban Barber logo"></a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
                 <a href="diensten.html">Diensten &amp; prijzen</a>
                 <a href="galerij.html">Galerij</a>
                 <a href="contact.html">Contact</a>
@@ -31,142 +21,90 @@
         </div>
     </header>
 
-    <main id="main">
-        <!-- ===== Hero ===== -->
-        <section class="hero">
-            <div class="hero__inner">
-                <div>
-                    <p class="hero__script">The</p>
-                    <h1>Urban Barber</h1>
-                    <p class="hero__tag">Haircuts · Bites · Drinks</p>
-                    <p class="hero__text">Een strakke coupe, een goed gesprek en iets lekkers aan de bar. Welkom in onze barbershop van hout en steen.</p>
-                    <div class="hero__buttons">
-                        <a href="contact.html#contactformulier" class="btn">Plan een afspraak</a>
-                        <a href="diensten.html" class="btn btn--ghost">Meer info</a>
-                    </div>
-                </div>
-                <img class="hero__photo" src="img/03_barberwerkplek.jpg" alt="Barberwerkplek in The Urban Barber">
-            </div>
-        </section>
-
-        <!-- ===== Diensten & prijzen ===== -->
-        <section class="section">
-            <div class="container">
-                <div class="section__head">
-                    <h2>Diensten &amp; prijzen</h2>
-                    <a href="diensten.html">Alle prijzen &rarr;</a>
-                </div>
-                <div class="grid-4">
-                    <article class="card service-card">
-                        <h3>Knippen</h3>
-                        <span class="price">€ 30</span>
-                        <p>Klassieke herensnit</p>
-                    </article>
-                    <article class="card service-card">
-                        <h3>Scheren</h3>
-                        <span class="price">€ 28</span>
-                        <p>Hot towel scheerbeurt</p>
-                    </article>
-                    <article class="card service-card">
-                        <h3>Knippen + baard</h3>
-                        <span class="price">€ 45</span>
-                        <p>Coupe én baard strak</p>
-                    </article>
-                    <article class="card service-card">
-                        <h3>Hapje &amp; drankje</h3>
-                        <span class="price">Bar</span>
-                        <p>Altijd een drankje van het huis</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Galerij ===== -->
-        <section class="section section--wood">
-            <div class="container">
-                <div class="section__head">
-                    <h2>Galerij</h2>
-                    <a href="galerij.html">Bekijk alle foto's &rarr;</a>
-                </div>
-                <div class="gallery">
-                    <figure class="gallery__item"><img src="img/01_pompadour_fade.jpg" alt="Pompadour fade" loading="lazy"></figure>
-                    <figure class="gallery__item"><img src="img/06_lederen_lounge.jpg" alt="Lederen lounge" loading="lazy"></figure>
-                    <figure class="gallery__item"><img src="img/03_strakke_fade.jpg" alt="Strakke fade" loading="lazy"></figure>
-                    <figure class="gallery__item"><img src="img/07_bar_en_wachtruimte.jpg" alt="Bar en wachtruimte" loading="lazy"></figure>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Openingstijden & locatie ===== -->
-        <section class="section">
-            <div class="container">
-                <div class="section__head">
-                    <h2>Openingstijden &amp; locatie</h2>
-                </div>
-                <div class="contact-grid">
-                    <div class="card">
-                        <table class="hours">
-                            <tbody>
-                                <tr data-days="1-6"><td>Ma – Za</td><td>10:00 – 20:00</td></tr>
-                                <tr data-days="0"><td>Zo</td><td>Gesloten</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="open-status"></p>
-                        <address class="address">Laan van de Mensenrechten 500</address>
-                    </div>
-                    <div class="card map">
-                        <iframe title="Kaart: Laan van de Mensenrechten 500" loading="lazy"
-                            src="https://maps.google.com/maps?q=Laan%20van%20de%20Mensenrechten%20500%20Apeldoorn&amp;z=15&amp;output=embed"></iframe>
-                    </div>
-                    <form class="card form form-card" id="contactformulier" novalidate>
-                        <h3>Contactformulier</h3>
-                        <div class="field">
-                            <label for="naam">Naam</label>
-                            <input type="text" id="naam" name="naam" autocomplete="name" required>
-                        </div>
-                        <div class="field">
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email" autocomplete="email" required>
-                        </div>
-                        <div class="field">
-                            <label for="bericht">Bericht</label>
-                            <textarea id="bericht" name="bericht" rows="3" required></textarea>
-                        </div>
-                        <p class="form__msg" role="status"></p>
-                        <button type="submit" class="btn btn--small">Verstuur</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ===== Footer (zelfde op elke pagina) ===== -->
-    <footer class="footer">
+    <section class="hero">
         <div class="container">
-            <div class="footer__grid">
-                <div>
-                    <img src="img/logo.jpg" alt="The Urban Barber" class="footer__logo">
-                    <p>Haircuts · Bites · Drinks</p>
+            <div class="hero-tekst">
+                <h1>The Urban Barber</h1>
+                <p>Barbershop in Apeldoorn. Knippen, scheren en een drankje aan de bar.</p>
+                <a href="contact.html" class="knop">Plan een afspraak</a>
+                <a href="diensten.html" class="knop knop-rand">Meer info</a>
+            </div>
+            <div class="hero-foto">
+                <img src="img/03_barberwerkplek.jpg" alt="Werkplek in de barbershop">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Diensten &amp; prijzen</h2>
+            <div class="blokken">
+                <div class="blok">
+                    <h3>Knippen</h3>
+                    <p class="prijs">&euro; 30</p>
                 </div>
-                <div>
-                    <h3>Adres</h3>
-                    <p>Laan van de Mensenrechten 500</p>
+                <div class="blok">
+                    <h3>Scheren</h3>
+                    <p class="prijs">&euro; 25</p>
                 </div>
-                <div>
-                    <h3>Openingstijden</h3>
-                    <p>Ma – Za 10:00 – 20:00<br>Zo gesloten</p>
+                <div class="blok">
+                    <h3>Knippen + baard</h3>
+                    <p class="prijs">&euro; 45</p>
                 </div>
-                <div>
-                    <h3>Volg ons</h3>
-                    <ul>
-                        <li><a href="#" rel="noopener">Instagram</a></li>
-                        <li><a href="#" rel="noopener">Facebook</a></li>
-                        <li><a href="#" rel="noopener">TikTok</a></li>
-                    </ul>
+                <div class="blok">
+                    <h3>Hapje &amp; drankje</h3>
+                    <p>Bij elke afspraak</p>
                 </div>
             </div>
-            <p class="footer__bottom">&copy; <span class="year">2026</span> The Urban Barber · Website-template ADHW</p>
         </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Galerij</h2>
+            <div class="galerij">
+                <img src="img/01_pompadour_fade.jpg" alt="Pompadour fade">
+                <img src="img/06_lederen_lounge.jpg" alt="Lounge">
+                <img src="img/03_strakke_fade.jpg" alt="Strakke fade">
+                <img src="img/07_bar_en_wachtruimte.jpg" alt="Bar">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Openingstijden &amp; locatie</h2>
+            <div class="contact">
+                <div class="vak">
+                    <h3>Openingstijden</h3>
+                    <p>Ma t/m za: 10:00 - 20:00<br>Zo: gesloten</p>
+                    <h3>Adres</h3>
+                    <p>Laan van de Mensenrechten 500<br>Apeldoorn</p>
+                </div>
+                <div class="vak kaart">
+                    <iframe src="https://maps.google.com/maps?q=Laan%20van%20de%20Mensenrechten%20500%20Apeldoorn&amp;z=15&amp;output=embed" title="Kaart" loading="lazy"></iframe>
+                </div>
+                <form class="vak" id="contactformulier">
+                    <h3>Contactformulier</h3>
+                    <label for="naam">Naam</label>
+                    <input type="text" id="naam" name="naam" required>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="bericht">Bericht</label>
+                    <textarea id="bericht" name="bericht" rows="4" required></textarea>
+                    <button type="submit" class="knop">Verstuur</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Laan van de Mensenrechten 500, Apeldoorn | Ma t/m za 10:00 - 20:00</p>
+        <p>
+            <!-- links naar socials nog invullen -->
+            <a href="#">Instagram</a> | <a href="#">Facebook</a>
+        </p>
+        <p>&copy; 2026 The Urban Barber</p>
     </footer>
 
     <script src="scripts/script.js"></script>
