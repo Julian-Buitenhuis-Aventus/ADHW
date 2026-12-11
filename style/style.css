@@ -202,6 +202,9 @@ h3 { font-size: 1.15rem; font-weight: 600; color: var(--cream); }
 
 /* ---------- 7. Kaarten (diensten) ---------- */
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 4vw, 3rem); }
+.align-center { align-items: center; }
+.rounded { border-radius: calc(var(--radius) * 1.5); border: 1px solid var(--line); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 
 .card {
     background: var(--charcoal);
@@ -246,6 +249,7 @@ h3 { font-size: 1.15rem; font-weight: 600; color: var(--cream); }
     transition: transform 0.4s, filter 0.4s;
 }
 .gallery__item:hover img { transform: scale(1.04); filter: brightness(1); }
+.gallery--portrait { grid-template-columns: repeat(5, 1fr); }
 .gallery--portrait .gallery__item img { aspect-ratio: 4 / 5; }
 .gallery figcaption { padding: 0.7rem 1rem; font-weight: 600; color: var(--cream); font-size: 0.92rem; text-align: left; }
 
@@ -323,6 +327,8 @@ textarea { resize: vertical; }
 @media (max-width: 1000px) {
     .grid-4, .gallery { grid-template-columns: repeat(2, 1fr); }
     .contact-grid { grid-template-columns: 1fr 1fr; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .gallery--portrait { grid-template-columns: repeat(3, 1fr); }
     .contact-grid .form-card { grid-column: 1 / -1; }
     .footer__grid { grid-template-columns: 1fr 1fr; }
 }
@@ -351,7 +357,7 @@ textarea { resize: vertical; }
 /* Telefoon */
 @media (max-width: 560px) {
     .grid-4, .contact-grid, .footer__grid { grid-template-columns: 1fr; }
-    .gallery { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+    .gallery, .gallery--portrait { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
     .gallery figcaption { padding: 0.5rem 0.6rem; font-size: 0.82rem; }
     .hero { width: 100%; margin-top: 0; border-radius: 0; border-inline: 0; }
     .hero__buttons { flex-direction: column; }
