@@ -1,0 +1,364 @@
+/* =========================================================
+   The Urban Barber – website-template
+   Kleuren uit het logo en de zaak: zwart, goud/messing,
+   crème, hout en baksteen.
+   Opbouw: 1. variabelen  2. basis  3. knoppen  4. header/nav
+           5. hero  6. secties  7. kaarten  8. galerij
+           9. contact/formulier  10. footer  11. responsive
+   ========================================================= */
+
+/* ---------- 1. Variabelen ---------- */
+:root {
+    --black: #0e0c0a;
+    --charcoal: #1a1714;
+    --wood: #2a1f17;
+    --wood-light: #3b2b1f;
+    --gold: #c9a063;
+    --gold-light: #e3c48f;
+    --cream: #f3e9d7;
+    --text: #e8dfd0;
+    --muted: #a89b88;
+    --line: rgba(201, 160, 99, 0.25);
+    --radius: 10px;
+    --header-h: 72px;
+    --font-display: "Bebas Neue", Impact, sans-serif;
+    --font-script: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------- 2. Basis ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 1rem); }
+
+body {
+    background: var(--black);
+    color: var(--text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1; }
+
+img { display: block; max-width: 100%; }
+a { color: var(--gold-light); }
+a:hover { color: var(--cream); }
+
+.container { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+
+h1, h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--cream);
+    line-height: 1;
+}
+h1 { font-size: clamp(3.2rem, 9vw, 6rem); }
+h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 0.75rem; }
+h3 { font-size: 1.15rem; font-weight: 600; color: var(--cream); }
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    font-size: 0.75rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+.muted { color: var(--muted); }
+.note { font-size: 0.8rem; color: var(--muted); margin-top: 1.5rem; }
+
+.skip-link {
+    position: absolute; left: 1rem; top: -3rem; z-index: 200;
+    background: var(--gold); color: var(--black);
+    padding: 0.5rem 1rem; border-radius: var(--radius);
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---------- 3. Knoppen ---------- */
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    border: 1px solid var(--gold);
+    padding: 0.85rem 1.6rem;
+    border-radius: var(--radius);
+    font: 600 0.95rem var(--font-body);
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.btn:hover { background: var(--gold-light); color: var(--black); }
+.btn--ghost { background: transparent; color: var(--cream); border-color: var(--cream); }
+.btn--ghost:hover { background: var(--cream); color: var(--black); }
+.btn--small { padding: 0.5rem 1rem; font-size: 0.85rem; }
+
+:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
+
+/* ---------- 4. Header & navigatie ---------- */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(14, 12, 10, 0.95);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(6px);
+}
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--header-h);
+}
+.header__logo img { height: 56px; width: auto; }
+
+.nav { display: flex; align-items: center; gap: 1.75rem; }
+.nav a:not(.btn) {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding-block: 0.25rem;
+    border-bottom: 2px solid transparent;
+}
+.nav a:not(.btn):hover { color: var(--gold-light); }
+.nav a[aria-current="page"] { color: var(--gold-light); border-bottom-color: var(--gold); }
+
+.nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: 0.5rem; }
+.nav-toggle span {
+    display: block; width: 24px; height: 2px; margin: 5px 0;
+    background: var(--cream);
+    transition: transform 0.2s, opacity 0.2s;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ---------- 5. Hero (homepage) ---------- */
+.hero {
+    position: relative;
+    margin: 1.25rem auto 0;
+    width: min(1180px, 100% - 2.5rem);
+    border-radius: calc(var(--radius) * 3);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: url("../img/01_overzicht_urban_barber.jpg") center / cover no-repeat;
+}
+.hero::before {
+    /* "faded" achtergrondfoto uit de wireframe */
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(14,12,10,0.95) 0%, rgba(14,12,10,0.82) 55%, rgba(14,12,10,0.6) 100%);
+}
+.hero__inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(2rem, 6vw, 4.5rem);
+}
+.hero__script {
+    font-family: var(--font-script);
+    font-style: italic;
+    font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+    color: var(--cream);
+    margin-bottom: -0.3rem;
+}
+.hero__tag { text-transform: uppercase; letter-spacing: 0.35em; color: var(--gold); font-size: 0.8rem; margin: 0.75rem 0 1.25rem; }
+.hero__text { max-width: 30rem; font-size: 1.05rem; margin-bottom: 2rem; }
+.hero__buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero__photo {
+    border-radius: calc(var(--radius) * 1.5);
+    border: 1px solid var(--line);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+}
+
+/* Kleine paginabanner voor de subpagina's */
+.page-banner {
+    position: relative;
+    padding-block: clamp(3rem, 8vw, 5rem);
+    background: url("../img/09_kappersstoelen_met_bakstenen_wand.jpg") center / cover;
+    border-bottom: 1px solid var(--line);
+}
+.page-banner::before { content: ""; position: absolute; inset: 0; background: rgba(14,12,10,0.82); }
+.page-banner .container { position: relative; }
+.page-banner p:last-child { color: var(--muted); max-width: 36rem; }
+
+/* ---------- 6. Secties ---------- */
+.section { padding-block: clamp(3.5rem, 8vw, 5.5rem); }
+.section__head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.section__head p { color: var(--muted); max-width: 36rem; }
+.section--wood {
+    background:
+        linear-gradient(rgba(26,20,15,0.93), rgba(26,20,15,0.93)),
+        repeating-linear-gradient(90deg, var(--wood) 0 6px, var(--wood-light) 6px 7px, var(--wood) 7px 60px);
+    border-block: 1px solid var(--line);
+}
+
+/* ---------- 7. Kaarten (diensten) ---------- */
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+
+.card {
+    background: var(--charcoal);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(1.25rem, 3vw, 2rem);
+}
+.service-card { text-align: center; display: grid; gap: 0.4rem; align-content: center; transition: border-color 0.2s, transform 0.2s; }
+.service-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.price { font-family: var(--font-display); font-size: 1.8rem; color: var(--gold-light); letter-spacing: 0.03em; }
+.service-card p { color: var(--muted); font-size: 0.92rem; }
+
+/* Prijslijst (dienstenpagina) */
+.price-list { display: grid; gap: 0.25rem; }
+.price-list__item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.25rem 1rem;
+    padding-block: 1.1rem;
+    border-bottom: 1px dashed var(--line);
+}
+.price-list__item p { grid-column: 1 / -1; color: var(--muted); font-size: 0.95rem; }
+.price-list__item .price { font-size: 1.6rem; }
+.duration { font-size: 0.75rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; }
+
+/* ---------- 8. Galerij ---------- */
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.gallery__item {
+    border: 1px solid var(--line);
+    padding: 0;
+    background: var(--charcoal);
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: zoom-in;
+    margin: 0;
+}
+.gallery__item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    filter: brightness(0.9);
+    transition: transform 0.4s, filter 0.4s;
+}
+.gallery__item:hover img { transform: scale(1.04); filter: brightness(1); }
+.gallery--portrait .gallery__item img { aspect-ratio: 4 / 5; }
+.gallery figcaption { padding: 0.7rem 1rem; font-weight: 600; color: var(--cream); font-size: 0.92rem; text-align: left; }
+
+.lightbox {
+    position: fixed; inset: 0; z-index: 100;
+    background: rgba(0,0,0,0.85);
+    display: grid; place-items: center;
+    padding: 1.25rem;
+}
+.lightbox[hidden] { display: none; }
+.lightbox img { max-height: 88vh; border-radius: var(--radius); }
+.lightbox__close {
+    position: absolute; top: 1rem; right: 1.25rem;
+    background: none; border: 0; color: var(--cream);
+    font-size: 2.5rem; line-height: 1; cursor: pointer;
+}
+
+/* ---------- 9. Contact, kaart & formulier ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.3fr 1.3fr; gap: 1rem; align-items: stretch; }
+
+.hours { border-collapse: collapse; width: 100%; margin-bottom: 1.5rem; }
+.hours td { padding: 0.3rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+.hours td:last-child { text-align: right; color: var(--muted); }
+.hours tr.today td { color: var(--gold-light); font-weight: 600; }
+.open-status { font-size: 0.9rem; margin-bottom: 1.25rem; }
+.open-status::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 0.5rem; background: currentColor; }
+.open-status.is-open { color: #8fc48a; }
+.open-status.is-closed { color: #e48a72; }
+.address { font-style: normal; }
+
+.map { padding: 0; overflow: hidden; min-height: 300px; }
+.map iframe { width: 100%; height: 100%; min-height: 300px; border: 0; display: block; filter: grayscale(0.4) contrast(1.05); }
+
+.form { display: grid; gap: 1rem; }
+.field { display: grid; gap: 0.35rem; }
+label { font-size: 0.85rem; font-weight: 500; color: var(--cream); }
+input, select, textarea {
+    width: 100%;
+    background: var(--black);
+    color: var(--text);
+    border: 1px solid #3a322a;
+    border-radius: var(--radius);
+    padding: 0.7rem 0.85rem;
+    font: inherit;
+    color-scheme: dark;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--gold); outline: none; }
+textarea { resize: vertical; }
+.form .btn { justify-self: end; }
+.invalid { border-color: #c0573f; }
+.form__msg { font-size: 0.9rem; }
+.form__msg:empty { display: none; }
+.form__msg.is-error { color: #e48a72; }
+.form__msg.is-ok { color: #8fc48a; }
+
+/* ---------- 10. Footer ---------- */
+.footer {
+    margin-top: 1rem;
+    border-top: 1px solid var(--line);
+    background: var(--charcoal);
+    padding-block: 2.5rem 1.5rem;
+    font-size: 0.92rem;
+    color: var(--muted);
+}
+.footer__grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 2rem; }
+.footer__logo { width: 140px; margin-bottom: 0.75rem; }
+.footer h3 { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 0.6rem; }
+.footer ul { list-style: none; display: grid; gap: 0.3rem; }
+.footer a { color: var(--text); text-decoration: none; }
+.footer a:hover { color: var(--gold-light); }
+.footer__bottom { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.06); text-align: center; font-size: 0.8rem; }
+
+/* ---------- 11. Responsive ---------- */
+/* Tablet */
+@media (max-width: 1000px) {
+    .grid-4, .gallery { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid .form-card { grid-column: 1 / -1; }
+    .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Mobiel menu */
+@media (max-width: 800px) {
+    .nav-toggle { display: block; }
+    .nav {
+        position: absolute;
+        top: var(--header-h); left: 0; right: 0;
+        flex-direction: column; align-items: stretch; gap: 0;
+        background: var(--black);
+        border-bottom: 1px solid var(--line);
+        padding: 0.5rem 1.25rem 1.25rem;
+        display: none;
+    }
+    .nav.open { display: flex; }
+    .nav a:not(.btn) { padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .nav a[aria-current="page"] { border-bottom-color: rgba(255,255,255,0.06); }
+    .nav .btn { margin-top: 1rem; }
+
+    .hero__inner { grid-template-columns: 1fr; }
+    .hero::before { background: linear-gradient(180deg, rgba(14,12,10,0.85), rgba(14,12,10,0.95)); }
+}
+
+/* Telefoon */
+@media (max-width: 560px) {
+    .grid-4, .contact-grid, .footer__grid { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+    .gallery figcaption { padding: 0.5rem 0.6rem; font-size: 0.82rem; }
+    .hero { width: 100%; margin-top: 0; border-radius: 0; border-inline: 0; }
+    .hero__buttons { flex-direction: column; }
+    .form .btn { justify-self: stretch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+}
