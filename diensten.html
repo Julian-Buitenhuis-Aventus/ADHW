@@ -3,133 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diensten &amp; prijzen | The Urban Barber</title>
-    <meta name="description" content="Prijzen voor knippen, fades, baard trimmen en hot towel scheren bij The Urban Barber.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <title>Diensten &amp; prijzen - The Urban Barber</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <a href="#main" class="skip-link">Naar inhoud</a>
 
-    <!-- ===== Header (zelfde op elke pagina) ===== -->
-    <header class="header">
-        <div class="container header__inner">
-            <a href="index.html" class="header__logo" aria-label="The Urban Barber, naar home">
-                <img src="img/logo.jpg" alt="Logo The Urban Barber">
-            </a>
-            <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav">
-                <span></span><span></span><span></span>
-            </button>
-            <nav class="nav" id="nav" aria-label="Hoofdmenu">
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo"><img src="img/logo.jpg" alt="The Urban Barber logo"></a>
+            <nav>
                 <a href="index.html">Home</a>
-                <a href="diensten.html" aria-current="page">Diensten &amp; prijzen</a>
+                <a href="diensten.html" class="active">Diensten &amp; prijzen</a>
                 <a href="galerij.html">Galerij</a>
                 <a href="contact.html">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main id="main">
-        <section class="page-banner">
-            <div class="container">
-                <p class="eyebrow">Wat we doen</p>
-                <h1>Diensten &amp; prijzen</h1>
-                <p>Bij elke behandeling krijg je een drankje van de bar. Alle prijzen zijn inclusief btw.</p>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="container grid-2">
-                <div class="card">
-                    <h2>Haar</h2>
-                    <div class="price-list">
-                        <div class="price-list__item">
-                            <h3>Knippen</h3><span class="price">€ 30</span>
-                            <p>Klassieke herensnit met schaar en tondeuse, afgemaakt met styling naar keuze. <span class="duration">ca. 30 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>Fade</h3><span class="price">€ 35</span>
-                            <p>Skin-, low-, mid- of high fade. Strak in elkaar overlopend, tot op de millimeter. <span class="duration">ca. 40 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>Wassen, knippen &amp; stylen</h3><span class="price">€ 38</span>
-                            <p>Haarwassing met hoofdhuidmassage, knipbeurt en styling met onze eigen producten. <span class="duration">ca. 45 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>Kinderen (t/m 12 jaar)</h3><span class="price">€ 22</span>
-                            <p>Een frisse coupe voor de kleinste klanten, rustig en met aandacht. <span class="duration">ca. 25 min</span></p>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <h2>Baard &amp; scheren</h2>
-                    <div class="price-list">
-                        <div class="price-list__item">
-                            <h3>Baard trimmen</h3><span class="price">€ 20</span>
-                            <p>Baard in model brengen, contouren strak zetten en verzorgen met baardolie. <span class="duration">ca. 20 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>Hot towel scheren</h3><span class="price">€ 28</span>
-                            <p>Traditionele scheerbeurt met mes, warme handdoeken en verzorgende aftershave. <span class="duration">ca. 30 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>Knippen + baard</h3><span class="price">€ 45</span>
-                            <p>Knipbeurt en baard trimmen in één afspraak. <span class="duration">ca. 50 min</span></p>
-                        </div>
-                        <div class="price-list__item">
-                            <h3>The Urban Deal</h3><span class="price">€ 50</span>
-                            <p>Knippen + baard trimmen + hot towel. Het complete pakket, met een drankje naar keuze. <span class="duration">ca. 60 min</span></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section--wood">
-            <div class="container grid-2 align-center">
-                <img class="rounded" src="img/07_bar_en_wachtruimte.jpg" alt="Bar en wachtruimte" loading="lazy">
-                <div>
-                    <p class="eyebrow">Bites &amp; drinks</p>
-                    <h2>Hapje &amp; drankje</h2>
-                    <p class="muted">Wachten doe je bij ons aan de bar. Koffie, fris of een biertje en iets kleins te eten: bij elke behandeling krijg je een drankje van het huis.</p>
-                    <p><a href="contact.html#contactformulier" class="btn" style="margin-top:1.5rem">Plan een afspraak</a></p>
-                </div>
-            </div>
-            <div class="container">
-                <p class="note">* Template: prijzen en tijden zijn voorbeeldwaarden en moeten nog door de opdrachtgever bevestigd worden.</p>
-            </div>
-        </section>
-    </main>
-
-    <!-- ===== Footer (zelfde op elke pagina) ===== -->
-    <footer class="footer">
+    <section class="pagina-titel">
         <div class="container">
-            <div class="footer__grid">
-                <div>
-                    <img src="img/logo.jpg" alt="The Urban Barber" class="footer__logo">
-                    <p>Haircuts · Bites · Drinks</p>
-                </div>
-                <div>
-                    <h3>Adres</h3>
-                    <p>Laan van de Mensenrechten 500</p>
-                </div>
-                <div>
-                    <h3>Openingstijden</h3>
-                    <p>Ma – Za 10:00 – 20:00<br>Zo gesloten</p>
-                </div>
-                <div>
-                    <h3>Volg ons</h3>
-                    <ul>
-                        <li><a href="#" rel="noopener">Instagram</a></li>
-                        <li><a href="#" rel="noopener">Facebook</a></li>
-                        <li><a href="#" rel="noopener">TikTok</a></li>
-                    </ul>
-                </div>
-            </div>
-            <p class="footer__bottom">&copy; <span class="year">2026</span> The Urban Barber · Website-template ADHW</p>
+            <h1>Diensten &amp; prijzen</h1>
         </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <table class="prijzen">
+                <tr><td>Knippen</td><td>&euro; 30</td></tr>
+                <tr><td>Fade</td><td>&euro; 35</td></tr>
+                <tr><td>Scheren</td><td>&euro; 25</td></tr>
+                <tr><td>Baard trimmen</td><td>&euro; 20</td></tr>
+                <tr><td>Knippen + baard</td><td>&euro; 45</td></tr>
+                <tr><td>Kinderen t/m 12 jaar</td><td>&euro; 22</td></tr>
+            </table>
+            <p>Bij elke afspraak krijg je een drankje van de bar.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Laan van de Mensenrechten 500, Apeldoorn | Ma t/m za 10:00 - 20:00</p>
+        <p>
+            <!-- links naar socials nog invullen -->
+            <a href="#">Instagram</a> | <a href="#">Facebook</a>
+        </p>
+        <p>&copy; 2026 The Urban Barber</p>
     </footer>
 
     <script src="scripts/script.js"></script>
