@@ -6,6 +6,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "5500", "--directory", "test-website"],
       "port": 5500
+    },
+    {
+      "name": "template",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5510"],
+      "port": 5510
     }
   ]
 }
