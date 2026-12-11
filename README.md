@@ -1,7 +1,7 @@
 # The Urban Barber - website-template
 
 Template voor de website van The Urban Barber, gemaakt voor Project 2 (opdracht 3: GitHub & website-template).
-De template is gemaakt met HTML en CSS en is gebaseerd op onze wireframe (`Files/Wireframe Urban Barber.png`).
+De template is gemaakt met alleen HTML en CSS en is gebaseerd op onze wireframe (`documenten/Wireframe Urban Barber.png`).
 
 Live: https://julian-buitenhuis-aventus.github.io/ADHW/
 
@@ -11,17 +11,24 @@ Live: https://julian-buitenhuis-aventus.github.io/ADHW/
 - `diensten.html` - prijslijst
 - `galerij.html` - foto's van kapsels en de zaak
 - `contact.html` - openingstijden, kaart en contactformulier
+- `bedankt.html` - pagina die je ziet na het versturen van het formulier
 
 Alle pagina's hebben dezelfde header met navigatie en dezelfde footer.
 
 ## Mappen
 
-- `style/` - CSS
-- `scripts/` - JavaScript (alleen voor het contactformulier)
-- `img/` - afbeeldingen voor de website
-- `data/` - originele afbeeldingen
-- `Files/` - wireframe, use case, personas en requirements
-- `test-website/` - eerste testversie
+```
+ADHW/
+├── index.html, diensten.html, galerij.html, contact.html, bedankt.html
+├── css/style.css
+├── img/
+│   ├── logo.jpg
+│   ├── kapsels/                 foto's van kapsels
+│   └── zaak/                    foto's van de zaak
+├── documenten/                  wireframe, use case, personas en requirements
+├── originele-afbeeldingen/      originele foto's van de opdrachtgever (groot)
+└── test-website/                eerste testversie
+```
 
 ## Responsive
 
@@ -62,4 +69,4 @@ We werken nooit direct op `main`.
 
 ## Let op
 
-De prijzen en de links naar socials zijn nog voorbeelden. Het contactformulier verstuurt nog niks.
+De prijzen en de links naar socials zijn nog voorbeelden. Het contactformulier verstuurt nog niks, je komt alleen op de bedankt-pagina.
