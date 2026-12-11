@@ -84,7 +84,7 @@ nav a.active {
 
 /* hero op de homepage */
 .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('../img/01_overzicht_urban_barber.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('../img/zaak/01_overzicht_urban_barber.jpg');
     background-size: cover;
     background-position: center;
     padding: 60px 0;
